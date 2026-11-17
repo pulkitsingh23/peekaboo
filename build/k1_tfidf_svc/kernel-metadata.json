@@ -1,0 +1,18 @@
+{
+  "title": "NTL K1 TFIDF SVC",
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "crtproduction/name-that-llm-open-pool"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [],
+  "kernel_sources": [],
+  "id": "coderhqxg50/ntl-k1-tfidf-svc",
+  "code_file": "k1_tfidf_svc.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true
+}

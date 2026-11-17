@@ -1,0 +1,21 @@
+{
+  "title": "NTL K4 Qwen LoRA",
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "crtproduction/name-that-llm-open-pool"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen-3/transformers/0.6b/1"
+  ],
+  "kernel_sources": [],
+  "id": "coderhqxg50/ntl-k4-qwen-lora",
+  "code_file": "k4_qwen_lora.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "machine_shape": "NvidiaTeslaT4"
+}

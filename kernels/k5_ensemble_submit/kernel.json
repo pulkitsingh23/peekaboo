@@ -1,0 +1,19 @@
+{
+  "slug": "ntl-k5-ensemble-submit",
+  "title": "NTL K5 Ensemble Submit",
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["name-that-llm"],
+  "model_sources": [
+    "qwen-lm/qwen-3-embedding/transformers/0.6b/1",
+    "qwen-lm/qwen-3-embedding/transformers/4b/1",
+    "qwen-lm/qwen-3/transformers/0.6b/1"
+  ],
+  "kernel_sources": [
+    "coderhqxg50/ntl-k1-tfidf-svc",
+    "coderhqxg50/ntl-k2-qwen06-head",
+    "coderhqxg50/ntl-k3-qwen4b-head",
+    "coderhqxg50/ntl-k4-qwen-lora"
+  ]
+}

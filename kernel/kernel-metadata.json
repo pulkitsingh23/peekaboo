@@ -1,0 +1,14 @@
+{
+  "id": "coderhqxg50/name-that-llm-pool-svc-qwen-head",
+  "title": "Name That LLM Pool SVC Qwen Head",
+  "code_file": "submit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": ["crtproduction/name-that-llm-open-pool"],
+  "competition_sources": ["name-that-llm"],
+  "model_sources": ["qwen-lm/qwen-3-embedding/transformers/0.6b/1"],
+  "kernel_sources": []
+}

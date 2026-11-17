@@ -1,0 +1,15 @@
+.venv/
+data/
+__pycache__/
+*.parquet
+!sample_submission.parquet
+.ipynb_checkpoints/
+kernel_out/
+emb/
+models/
+oof/
+runs/
+*.joblib
+*.pt
+*.npy
+

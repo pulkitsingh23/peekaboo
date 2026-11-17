@@ -1,0 +1,21 @@
+{
+  "title": "NTL K3 Qwen4B Head",
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "crtproduction/name-that-llm-open-pool"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "model_sources": [
+    "qwen-lm/qwen-3-embedding/transformers/4b/1"
+  ],
+  "kernel_sources": [],
+  "id": "coderhqxg50/ntl-k3-qwen4b-head",
+  "code_file": "k3_qwen4b_head.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "machine_shape": "NvidiaTeslaT4"
+}
